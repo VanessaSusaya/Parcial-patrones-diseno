@@ -1,0 +1,15 @@
+com\serf\builder\ConcreteReportBuilder.class
+com\serf\adapters\IDataAdapter.class
+com\serf\facade\ReportService.class
+com\serf\adapters\CsvAdapter.class
+com\serf\composite\ReportComponent.class
+com\serf\SerfApplication.class
+com\serf\config\AppConfig.class
+com\serf\builder\IReportBuilder.class
+com\serf\model\Sale.class
+com\serf\model\Product.class
+com\serf\factory\ReportFactory.class
+com\serf\prototype\ReportPrototype.class
+com\serf\composite\ReportComposite.class
+com\serf\web\ReportController.class
+com\serf\composite\ReportLeaf.class

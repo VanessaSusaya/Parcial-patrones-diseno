@@ -1,0 +1,15 @@
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\SerfApplication.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\composite\ReportComposite.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\web\ReportController.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\adapters\CsvAdapter.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\factory\ReportFactory.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\builder\IReportBuilder.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\config\AppConfig.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\facade\ReportService.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\composite\ReportComponent.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\model\Product.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\adapters\IDataAdapter.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\composite\ReportLeaf.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\prototype\ReportPrototype.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\model\Sale.java
+C:\Users\LENOVO\Desktop\Cuarto ciclo\Patrones de diseño de software\serf_project\src\main\java\com\serf\builder\ConcreteReportBuilder.java
